@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "gaurmon": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://www.gaurmon.com/api/mcp?auth=required"
+      ]
+    }
+  }
+}

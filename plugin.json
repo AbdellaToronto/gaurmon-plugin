@@ -1,0 +1,18 @@
+{
+  "name": "gaurmon",
+  "displayName": "Gaurmon",
+  "version": "1.0.2",
+  "description": "Real local grocery flyer prices, unit-price comparisons, flyer image evidence, shopping lists, and savings tracking across Canadian grocery stores.",
+  "author": {
+    "name": "Gaurmon",
+    "url": "https://www.gaurmon.com"
+  },
+  "homepage": "https://www.gaurmon.com",
+  "repository": "https://github.com/AbdellaToronto/gaurmon-plugin",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "What's the cheapest chicken per kilo near M6H 2B6 this week?",
+    "Compare eggs, rice, black beans, and chicken thighs at stores near me",
+    "Show me this week's best grocery deals and build a store-grouped shopping list"
+  ]
+}
